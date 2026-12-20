@@ -51,14 +51,18 @@
 
 - date: "2026-03"
   text: >-
-    I receive [a grant](https://mta.ca/current-students/experiences-and-career/student-research/independent-student-research-grants) to conduct an independent computer science research project of my choosing (namely, [my RNN project]({{LINK_1}})) for the summer
-  links:
-    - placeholder: "{{LINK_1}}"
-      path: /research/#neural-network-theory
+    [*Crux.jl: Deep Reinforcement Learning in Julia*](https://doi.org/10.21105/joss.09620), a paper I refereed for the *Journal of Open Source Software*, is published
 
 - date: "2026-03"
   text: >-
     I speak again at [AUPAC 2026](https://event.fourwaves.com/2026aupac/pages) on heuristic algorithms for decomposing quantum states
+
+- date: "2026-02"
+  text: >-
+    I receive [a grant](https://mta.ca/current-students/experiences-and-career/student-research/independent-student-research-grants) to conduct an independent computer science research project of my choosing (namely, [my RNN project]({{LINK_1}})) for the summer
+  links:
+    - placeholder: "{{LINK_1}}"
+      path: /research/#neural-network-theory
 
 - date: "2026-02"
   text: >-

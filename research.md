@@ -21,6 +21,8 @@ In Summer 2026, I researched the class politics of technology alongside Dr. Hunt
 
 In particular, we argue that a new "digital capitalist class" consisting of Big Tech firms has arisen, whose monopoly on essential technological infrastructure has made it indispensable to both society and state. Using a class-theoretic framework, we study how this has degraded the Marxist and Gramscian conditions of revolution across the interconnected domains of corporate surveillance, institutional governance, national security, and civil society, as well as how to rebuild these conditions. We also draw on theoretical frameworks such as Foucault's regime of truth, Rouvroy and Berns's algorithmic governmentality, Couldry and Mejias's data colonialism, Giblin and Doctorow's chokepoint capitalism, and more to develop this argument.
 
+Dr. Hunt and I have since begun work on a second article tackling forms of techno-nationalism in peripheral/semi-peripheral EU states, examining how growing pressure to pursue technological sovereignty affects the solidarity of the European bloc amidst the US-China rivalry.
+
 ---
 
 ## Computer Science
@@ -51,7 +53,7 @@ My research in economics thus far encompasses two projects in strikingly differe
 
 ### Network analysis
 
-I am currently researching a class of graph structures known as communication networks with Dr. Brett. These are graphs whose edges are formed by self-interested agents associated with each node seeking to derive value from other nearby agents, with this payoff decaying exponentially as shortest-path distance increases. Our particular contribution to the field involves bounding the degree of each node and investigating how this affects the efficient and Nash structures that arise during network formation. We hope to finish a paper, *Unilateral link formation in degree-constrained communication networks*, by the end of the Fall 2026 term. (In the meantime, the [slides](/assets/slides/mscs-2026.pdf) from my October 2026 talk at the [2026 Science Atlantic MSCS Conference](https://event.fourwaves.com/mscs2026) offer a nice overview of our project.)
+I am currently researching a class of graph structures known as communication networks with Dr. Brett. These are graphs whose edges are formed by self-interested agents associated with each node seeking to derive value from other nearby agents, with this payoff decaying exponentially as shortest-path distance increases. Our particular contribution to the field involves bounding the degree of each node and investigating how this affects the efficient and Nash structures that arise during network formation. We hope to finish a paper, *Unilateral link formation in degree-constrained communication networks*, sometime in January or February 2027. (In the meantime, the [slides](/assets/slides/mscs-2026.pdf) from my October 2026 talk at the [2026 Science Atlantic MSCS Conference](https://event.fourwaves.com/mscs2026) offer a nice overview of our project.)
 
 ### Public finance
 
